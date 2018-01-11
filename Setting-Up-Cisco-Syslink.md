@@ -8,3 +8,4 @@ To access the GUI settings for the linksys, make sure the ethernet cable is in o
 
 The laptop always 192.168.2.100 or 192.168.3.100. The linksys will use the laptop's IP(192.168.3.100) as a route to Victoria, to the cable modem, to the Internet. 
 
+Final part is to allow ipforwarding and configuring firewalld to let laptop control the traffic from the linksys. 
